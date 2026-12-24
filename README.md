@@ -1,4 +1,4 @@
-# Forecasting Car Registrations by State in Malaysia
+# Forecasting Monthly Vehicle Registrations in Malaysia
 AAT6123 / ARA6123 Assignment (T2630). SDG 11, target 11.6.
 
 ## Members
