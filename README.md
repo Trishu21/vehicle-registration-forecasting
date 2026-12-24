@@ -2,8 +2,8 @@
 AAT6123 / ARA6123 Assignment (T2630). SDG 11, target 11.6.
 
 ## Members
-- [Name], [student ID]: data engineering and unsupervised learning
-- [Name], [student ID]: supervised learning and evaluation
+- [Sharvyenesh], [242UA244CG]: data engineering and unsupervised learning
+- [Trishulank Kalaiarasan], [252UA253G4]: supervised learning and evaluation
 
 ## How to run
     python -m venv .venv
